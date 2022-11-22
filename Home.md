@@ -1,4 +1,4 @@
-## The Path to become a Software developer.
+## The Path to become a Software developer. 🥇 
 ***
 > Our group topic is how to become a Software developer and the different paths you can take to become a software developer.
 
