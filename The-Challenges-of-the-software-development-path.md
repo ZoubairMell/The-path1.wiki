@@ -1,0 +1,1 @@
+## Here are some challenges you can encounter choosing this path 
