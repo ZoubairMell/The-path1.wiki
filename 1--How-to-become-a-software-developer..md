@@ -1,5 +1,6 @@
 ## How to Become a Great Software Developer
 
+
 ### Find a great mentor
 
 One of the best things you can do to become a great developer is to find an excellent mentor. A good mentor will provide sound advice on everything from architecture to design, and even how to improve your career path.
