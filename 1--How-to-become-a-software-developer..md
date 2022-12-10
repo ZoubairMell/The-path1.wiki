@@ -9,6 +9,6 @@ A person who is not in the same company or location may be the best mentor for y
 
 Find someone who understands software development and has had success in their career that you respect. 
 
-### Process to being succesfull
+### Process to being successful cesfull
 
-jjhsjhsidjkjsdjhjf
+
