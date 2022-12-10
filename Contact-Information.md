@@ -3,7 +3,7 @@
 
 🤘 Zoubair Mell Link to : [Github](https://github.com/ZoubairMell)
 
-👍 Nizar Fathallah Link to : https://github.com/nizarfathallah
+👍 Nizar Fathallah Link to : [Github](https://github.com/nizarfathallah)
 
 ❇️ Noora Link to : 
 
