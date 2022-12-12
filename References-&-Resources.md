@@ -1,6 +1,6 @@
 ## References and Resources 🎇 
 ***
-**Zoubair's resources:** ♠️ 
+**Zoubair's references and resources:** ♠️ 
 
 https://wearebrain.com/blog/software-development/career-path-for-a-software-developer/
 
