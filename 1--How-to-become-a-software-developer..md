@@ -4,7 +4,7 @@
 
 To start about how to become a software developer is by getting your bachelors or masters degree in a computer science or similar discipline. Another way to learn software developer bootcamps are somewhere between a degree program and a regular coding camp. 
 
-###Experience 
+### Experience 
 
 one of the best ways to find employment as a software developer is to gain real life working experience and finding an internship is a great way to get started in a high tech field. A coding camp can also help build experience.  
 
