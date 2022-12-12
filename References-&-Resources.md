@@ -7,9 +7,10 @@ https://wearebrain.com/blog/software-development/career-path-for-a-software-deve
 https://www.codemotion.com/magazine/soft-skills/it-careers/developer-careers-path/
 
 https://devdish.devwig.com/self-taught-boot-camp-or-university
+***
 
+**Noora's references and resources:** 👍 
 
-## Noora's references and resources.
 
 
 
