@@ -1,10 +1,10 @@
 ### Contact Information
 
 
-🤘 Zoubair Mell Link to : [Github](https://github.com/ZoubairMell)
+🤘 Zoubair Mell Link to: [Github](https://github.com/ZoubairMell)
 
-👍 Nizar Fathallah Link to : [Github](https://github.com/nizarfathallah)
+👍 Nizar Fathallah Link to: [Github](https://github.com/nizarfathallah)
 
-❇️ Noora Link to : 
+❇️ Noora Link to: [Github](https://github.com/nooresmaeel)
 
-🥇 Jagjot Link to : 
+🥇 Jagjot Link to: [Github](https://github.com/Jagjotdh)
