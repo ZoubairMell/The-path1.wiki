@@ -1,4 +1,5 @@
-## How to Become a Great Software Developer
+## How to Become a Great Software Developer 
+
 
 ### The way to start on be coming a software developer 
 
@@ -15,5 +16,5 @@ One of the best things you can do to become a great developer is to find an exce
 A person who is not in the same company or location may be the best mentor for you. You can talk to them and get their advice on the phone, via email, or online. A mentor doesn't have to work at your company nor be an expert developer.
 
 Find someone who understands software development and has had success in their career that you respect. That might help you. 
-
+m
 
