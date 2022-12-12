@@ -1,5 +1,5 @@
 ## Table of Contents
-1. First Part: Noora 💛 
+1. First Part: Noor 💛 
 
 2. Second Part: Zoubair 🐞 
 
