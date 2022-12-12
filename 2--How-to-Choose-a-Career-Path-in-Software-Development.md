@@ -31,12 +31,16 @@ By picking an IT career, you may develop yourself and make it easier to settle i
 * Network Administrator 👍 
 * Data Architect 🏹 
 * Hardware engineer 💇‍♂️ 
+
 *A Full-Stack developer is also a common path that people choose considering the money you make while being a Full-Stack developer. You can make up to 120.000$ yearly which is insane.*
 ## What kind of developer is the most in-demand?
 * Database administrator 💯 
+
 A database administrator is a computer assistant who stores, sorts, organizes, and retrieves data for various purposes within an organization. Secure and control data access by granting permissions to users who need the data. Companies always hire database administrators to manage their data. You are a programmer and have a background in IT topics. 
 * Software developer 🥇 
+
 Software developers create new software or applications. Write your own code and run tests to make sure what you write works effectively. Software developers are in high demand and usually well-paid.
 * DevOps Engineer 🦝 
+
 DevOps engineers collaborate with other engineers in the company to develop software and applications. They oversee the writing of code, identify where inefficiencies are in developed software, and provide solutions on how to run it efficiently. They do that by monitoring, troubleshooting, configuring, and handling the tasks they perform.
 Moving from one career to another requires a well-thought-out decision that you won't regret later. You should do enough research to determine the best career path for you. We ensure that your credentials are leveraged, your skills are developed, and potentially used to add value to you and your organization. Subscribe to our magazine to receive this article and other informative articles about the developer career path you should take. Code Motion provides well-researched content on current market trends and job postings in various industries.
