@@ -1,9 +1,13 @@
 ## How to Become a Great Software Developer
 
-
-### Find a great mentor
+### The way to start on be coming a software developer 
 
 To start about how to become a software developer is by getting your bachelors or masters degree in a computer science or similar discipline. Another way to learn software developer bootcamps are somewhere between a degree program and a regular coding camp. 
+
+
+
+
+### Find a great mentor
 
 One of the best things you can do to become a great developer is to find an excellent mentor. A good mentor will provide sound advice on everything from architecture to design, and even how to improve your career path.
 
