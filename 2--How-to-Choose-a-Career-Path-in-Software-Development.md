@@ -3,6 +3,7 @@
 ![maxresdefault](https://user-images.githubusercontent.com/114712222/206944497-99c505ea-c7c6-4db7-b555-9b7422fe0ebb.jpg)
 
 
+***
 
 Software development can be begun in a plethora of ways. Some people discover their love of programming in clubs at colleges or workshops in middle school. Others encounter development in the middle of their careers. The professional paths one can take in software development are incredibly varied. We are unable to declare one field to be superior to another. When hearing about a particular area of software development and the jobs involved, people may become perplexed. They inquire, "Is that person a true software developer or an engineer?" for example. The truth is that each post presents a unique task, and a candidate must decide which kind of difficulty he or she is willing to take on.
 But at some time, all prospective programmers must ask themselves the same question, regardless of how they enter the field of software development.
