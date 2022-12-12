@@ -1,8 +1,14 @@
-## References and Resources
+## References and Resources 🎇 
+***
+** Zoubair's resources: ♠️ 
+https://wearebrain.com/blog/software-development/career-path-for-a-software-developer/
 
-#### REFERENCES AND RESOURCES WILL BE CITED HERE
+https://www.codemotion.com/magazine/soft-skills/it-careers/developer-careers-path/
 
-## Noora's references and ressources.
+https://devdish.devwig.com/self-taught-boot-camp-or-university
 
-### HOW TO BECOME A SOFTWARRE DEV . 
+
+## Noora's references and resources.
+
+
 
