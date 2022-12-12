@@ -55,12 +55,12 @@ Moving from one career to another requires a well-thought-out decision that you 
 
 ## You can also choose the path of Boot Camps and Self-taught.
 ***
-## Self-Taught:
+## Self-Taught.
 
 This path can be a little intimidating, especially if you're brand-new to the industry and unsure of what you want to do for a living. As an illustration, frontend developer, backend developer, and full A stack developer are only used in web development.
 Depending on the principal technology or language they use (such as Java, JavaScript, Python, React, PHP, etc.), each developer might be divided into more particular jobs. Self-study is much simpler when you are certain of your goals. In my opinion, self-study is also the fastest route, but only if you have the perseverance to continue learning every day.
  You can learn HTML and CSS thoroughly in a few weeks. Then you can spend a few more weeks learning JavaScript. So after 4-6 weeks, you will be ready to build and publish your own static web application. In a few weeks, you can have a nice little portfolio with some personal (or freelance) projects. This may not be enough to get you a full-time job as a developer, but it's enough to expand your portfolio even further by letting you build static websites for your business with a local company.
-## Bootcamps:
+## Bootcamps.
 
 Coding School. Boot camps typically last 16–17 weeks and cost an average of $13,000. There are less expensive possibilities, such as Nu Camp in Memphis, Tennessee, where for roughly $2,200 you can finish a full-stack web + mobile programming course in 22 weeks.
 There are also alternatives with higher costs and options with quicker timeframes. In either case, the main goal of these boot camps is to give you the exact knowledge you need to begin a career in technology. You didn't get your broad understanding of computer science from a degree holder, but you are aware of the information you require to do the task. In addition, it is quicker and cheaper than studying. It's also likely that you'll be so distracted by the new technology that you won't learn anything, so your direction will be much more focused than if you followed the self-taught route. 
