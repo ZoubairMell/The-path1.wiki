@@ -1,4 +1,5 @@
 ## A Software Developer's available paths to build your career.
+***
 ![maxresdefault](https://user-images.githubusercontent.com/114712222/206944497-99c505ea-c7c6-4db7-b555-9b7422fe0ebb.jpg)
 
 
