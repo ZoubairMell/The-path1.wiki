@@ -19,9 +19,13 @@ Education and skills overviews, cover letters, and online presence. Many of the 
 * And finally, your own personal strengths.
 ## How do I choose my career path as a developer?
 It should be simple to choose a career as a developer. For professionals with developer expertise and a strong technological foundation, there is a substantial market. To get the most out of your expertise in this fiercely competitive area, you must make a good career decision. No of your field of expertise, the first requirement for climbing the career ladder is a passion for excellence.
+
 A strong IT or software-related degree is necessary to work in this industry and become a CIO. Second, to be competitive and stand out from the crowd, you must improve your soft skills. Technical skills primarily aid in the efficient completion of tasks, while soft skills help manage interactions with teammates and other individuals.
+
 **Before you chose your career as a developer**, you must pay attention to what you like or dislike before you make your decision. Observing what you don’t like about a specific job can help you decide on the path you want your developer career to take. Get to see the positive aspects and what you admire in the career choice you are attracted to or interested in, and those aspects will guide you into making an informed decision on the career you select. If you are transitioning from one job to another, create time to learn the skills of the profession, you want to shift to and make sure your interests and ambitions can be found in that profession.
+
 You must also think analytically. Consider your career search to be a detective in a crime drama, and before you make a choice, carefully weigh the pros and drawbacks. Determine whether the position fits your personality or demands by looking for hints. Check to see if the regular tasks and duties of the career you intend to pursue will make use of your aptitude and talents or bother you. Does the job interest you? Gather information about the career, then evaluate it to see if it fits your objective.
+
 Create a transition plan to help you adjust as you start to transition to the career you pick next once your vision of what you want becomes clearer. *You'll be assisted by a transition plan below:*
 1. Where do you want to go next in your career level?
 2. What kind of compensation are you looking for?
