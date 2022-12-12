@@ -14,3 +14,20 @@ https://devdish.devwig.com/self-taught-boot-camp-or-university
 
 
 
+
+
+***
+**Nizar's references and resources:** 🎉 
+
+
+
+
+
+
+***
+**Jagjot's references and resources:** 🔢 
+
+
+
+
+
