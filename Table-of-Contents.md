@@ -3,6 +3,6 @@
 
 2. Second Part: Zoubair 🐞 
 
-3. Thirst Part: Nizar 🐎 
+3. Third Part: Jagjot
 
-4. Fourth Part: Jagjot 😮‍💨 
+4. Fourth Part: Nizar 🐎 
