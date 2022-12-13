@@ -32,8 +32,8 @@ https://spaceiq.com/blog/flexible-work-environments/
 ***
 **Jagjot's references and resources:** 🔢 
 
-(https://xperti.io/blogs/software-development-challenges/
+https://xperti.io/blogs/software-development-challenges/
 
-(https://synoptek.com/insights/it-blogs/10-challenges-every-software-product-developer-faces/
+https://synoptek.com/insights/it-blogs/10-challenges-every-software-product-developer-faces/
 
-(https://www.blackbirdcode.com/post/how-coding-goes-wrong)
+https://www.blackbirdcode.com/post/how-coding-goes-wrong
