@@ -5,6 +5,6 @@
 
 👍 Nizar Fathallah Link to: [Github](https://github.com/nizarfathallah)
 
-❇️ Noora Link to: [Github](https://github.com/nooresmaeel)
+❇️ Noor Link to: [Github](https://github.com/nooresmaeel)
 
 🥇 Jagjot Link to: [Github](https://github.com/Jagjotdh)
