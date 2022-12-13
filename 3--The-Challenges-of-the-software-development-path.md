@@ -1,4 +1,4 @@
-# Potential Challenges of A Software Developer
+ Potential Challenges of A Software Developer
 ## Coding
 In the industry of software development there are a lot of difficulties due to the fact coding is very unforgiving, which means that one character is wrong in a code can make everything else not work correctly and it can be hard to find where you messed up if not thoroughly from the beginning.
 ## New tech
