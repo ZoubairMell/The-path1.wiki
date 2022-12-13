@@ -6,5 +6,4 @@ Another great challenge is the ever-advancing technology within software develop
 ## Communication
 Often when employed, projects are passed between departments and co-workers in order to make a final product. This means that it is very important to be a good listener as well as concise in answering questions. 
 
-Below is an illustration showing the various stages of development...
-![Your-perfect-development-team-1](https://user-images.githubusercontent.com/118238685/206880273-db3a03a6-d1d3-4226-91bc-752015d6cdbe.jpeg)
+Below is an illustration showing the various stages of development... ![Your-perfect-development-team-1](https://user-images.githubusercontent.com/118238685/206880273-db3a03a6-d1d3-4226-91bc-752015d6cdbe.jpeg)
